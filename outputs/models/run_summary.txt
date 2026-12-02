@@ -1,0 +1,9 @@
+Best model: XGBoost
+Test accuracy: 0.9689 (2678/2764)
+Test size n=2764
+Precision (macro): 0.9697
+Recall (macro): 0.9676
+F1 (macro): 0.9685
+Dummy majority-class accuracy: 0.5481
+5-fold CV mean (train set): 0.9683 std 0.0074
+Seed: 0, split: 75/25
